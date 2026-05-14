@@ -1,26 +1,50 @@
 import { createFileRoute } from "@tanstack/react-router";
+import Header from "@/components/site/Header";
+import Hero from "@/components/site/Hero";
+import About from "@/components/site/About";
+import Specialties from "@/components/site/Specialties";
+import Process from "@/components/site/Process";
+import Benefits from "@/components/site/Benefits";
+import Testimonials from "@/components/site/Testimonials";
+import Faq from "@/components/site/Faq";
+import { FinalCta, Footer } from "@/components/site/CtaFooter";
+import { useReveal } from "@/hooks/use-reveal";
 
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Dra. Laura Mendes — Psicóloga Clínica | Psicoterapia para adultos" },
+      {
+        name: "description",
+        content:
+          "Psicoterapia humanizada para adultos: ansiedade, autoestima, relacionamentos e autoconhecimento. Atendimento online e presencial em São Paulo.",
+      },
+      { property: "og:title", content: "Dra. Laura Mendes — Psicóloga Clínica" },
+      {
+        property: "og:description",
+        content:
+          "Um espaço seguro para cuidar da sua mente e reencontrar equilíbrio.",
+      },
+      { property: "og:type", content: "website" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. For sites with multiple pages (About, Services, Contact, etc.),
-// create separate route files (about.tsx, services.tsx, contact.tsx) — don't put all pages in this file.
-function PlaceholderIndex() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
-
 function Index() {
-  return <PlaceholderIndex />;
+  useReveal();
+  return (
+    <main className="bg-background text-foreground">
+      <Header />
+      <Hero />
+      <About />
+      <Specialties />
+      <Process />
+      <Benefits />
+      <Testimonials />
+      <Faq />
+      <FinalCta />
+      <Footer />
+    </main>
+  );
 }
