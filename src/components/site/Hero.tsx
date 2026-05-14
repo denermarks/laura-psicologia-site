@@ -7,25 +7,25 @@ export default function Hero() {
       <div className="absolute -top-32 -right-32 w-[480px] h-[480px] rounded-full bg-sage/15 blur-3xl pointer-events-none" />
       <div className="absolute top-40 -left-40 w-[360px] h-[360px] rounded-full bg-gold/10 blur-3xl pointer-events-none" />
 
-      <div className="container-prose relative z-10 text-center animate-[fade-up_0.9s_cubic-bezier(0.22,1,0.36,1)_both]">
-        <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.28em] text-muted-foreground justify-center">
+      <div className="container-prose relative z-10 text-left animate-[fade-up_0.9s_cubic-bezier(0.22,1,0.36,1)_both]">
+        <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.28em] text-muted-foreground">
           <span className="w-6 h-px bg-gold" />
           Psicologia Clínica & Bem-estar
           <span className="w-6 h-px bg-gold" />
         </span>
 
-        <h1 className="mt-8 text-4xl md:text-6xl lg:text-7xl leading-[1.08] text-foreground max-w-4xl mx-auto">
+        <h1 className="mt-8 text-4xl md:text-6xl lg:text-7xl leading-[1.08] text-foreground max-w-4xl">
           Um espaço seguro para cuidar da sua{" "}
           <em className="not-italic text-sage">mente</em> e reencontrar
           equilíbrio.
         </h1>
 
-        <p className="mt-8 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+        <p className="mt-8 text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
           Atendimento psicológico humanizado para adultos que desejam lidar
           melhor com ansiedade, emoções, autoestima e relacionamentos.
         </p>
 
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+        <div className="mt-10 flex flex-wrap items-center justify-start gap-4">
           <a
             href={WHATSAPP_URL}
             target="_blank"
@@ -42,7 +42,7 @@ export default function Hero() {
           </a>
         </div>
 
-        <div className="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs text-muted-foreground/80">
+        <div className="mt-12 flex flex-wrap items-center justify-start gap-x-8 gap-y-3 text-xs text-muted-foreground/80">
           <span className="inline-flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-sage" />
             CRP ativo: 06/000000
